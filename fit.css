@@ -1,0 +1,41 @@
+.s-hero h1 { hyphens: manual; }
+@media (min-width: 961px) and (max-height: 820px) {
+  .s-section { padding-top: 34px; scroll-margin-top: 64px; }
+  .s-section__head { margin-bottom: 16px; gap: 6px; }
+  .s-section__head h2 { font-size: 1.9rem; }
+  .s-board { grid-template-columns: 1fr 1fr; gap: 6px 56px; }
+  .s-board__row { padding: 6px 0; line-height: 1.35; font-size: .93rem; }
+  .s-board__name em { font-size: .76rem; }
+  .s-note { margin-top: 10px; }
+  .s-reviews li { padding: 18px; gap: 10px; }
+  .s-reviews blockquote { font-size: .96rem; line-height: 1.5; }
+  .s-photos { padding-top: 34px; }
+  .s-photos img { height: min(360px, calc(100vh - 190px)); aspect-ratio: auto; }
+
+  /* Продающий: запись целиком на первом экране */
+  .s-prod .s-hero { grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: 40px; padding: 12px 0 14px; }
+  .s-prod .s-hero h1 { font-size: 2.35rem; }
+  .s-prod .s-eyebrow { margin-bottom: 8px; }
+  .s-prod .s-lead { margin-top: 10px; font-size: 1rem; }
+  .s-prod .s-ticks { margin-top: 12px; gap: 6px; font-size: .94rem; }
+  .s-prod .s-rating { margin-top: 10px; }
+  .s-prod .s-hero__photo { margin-top: 10px; }
+  .s-prod .s-hero__photo img { aspect-ratio: auto; height: clamp(150px, calc(100vh - 500px), 250px); object-position: 50% 24%; }
+  .s-prod .s-hero__widget { position: static; }
+  .s-widget { padding: 14px 18px; gap: 9px; }
+  .s-widget__title { font-size: 1.15rem; }
+  .s-widget legend { margin-bottom: 4px; font-size: .72rem; }
+  .s-widget .s-chips { gap: 6px; }
+  .s-widget .s-chips--col { display: grid; grid-template-columns: 1fr 1fr; }
+  .s-widget .s-chip { min-height: 32px; padding: 3px 10px; font-size: .82rem; line-height: 1.2; }
+  .s-widget .s-chip--row { gap: 6px; min-height: 40px; }
+  .s-bubble { padding: 7px 12px; }
+  .s-bubble__label { margin-bottom: 1px; }
+  .s-bubble p { font-size: .84rem; line-height: 1.35; }
+  .s-widget .s-btn { min-height: 40px; }
+
+  /* Лайт: первый экран по высоте окна */
+  .s-lite .s-hero { padding: 18px 0 22px; }
+  .s-lite .s-hero h1 { font-size: 2.9rem; }
+  .s-lite .s-hero__img img { aspect-ratio: auto; height: calc(100vh - 104px); max-height: 640px; object-position: 62% 50%; }
+}
